@@ -34,7 +34,10 @@ class ProfilPage extends StatelessWidget {
     }
 
     return Scaffold(
-      appBar: AppBar(title: const Text('Profil')),
+      appBar: AppBar(
+        title: const Text('Profil'),
+        actions: [IconButton(onPressed: () {}, tooltip: 'Pengaturan', icon: const Icon(Icons.settings_outlined))],
+      ),
       body: ListView(
         children: [
           Container(
