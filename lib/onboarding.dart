@@ -1,6 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
-import 'Landing.dart';
+import 'landing.dart';
 import 'ilustrasi.dart';
 import 'titik.dart';
 

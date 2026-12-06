@@ -2,9 +2,9 @@ import 'package:material_ui/material_ui.dart';
 import 'package:hive_flutter/hive_flutter.dart';
 
 import 'settings.dart';
-import 'moodEntry.dart';
+import 'mood_entry.dart';
 import 'moodType.dart';
-import 'Grafik.dart';
+import 'graph.dart';
 
 class ProfilPage extends StatelessWidget {
   const ProfilPage({super.key});

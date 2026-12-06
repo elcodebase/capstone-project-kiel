@@ -3,7 +3,7 @@ import 'dart:math';
 import 'package:material_ui/material_ui.dart';
 import 'package:fl_chart/fl_chart.dart';
 
-import 'moodEntry.dart';
+import 'mood_entry.dart';
 
 class Grafik extends StatelessWidget {
   const Grafik({super.key, required this.daftar});

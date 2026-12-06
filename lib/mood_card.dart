@@ -1,7 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
-import 'moodFace.dart';
-import 'moodEntry.dart';
+import 'mood_face.dart';
+import 'mood_entry.dart';
 import 'create.dart';
 
 class KartuMood extends StatelessWidget {

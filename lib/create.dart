@@ -1,8 +1,8 @@
 import 'package:material_ui/material_ui.dart';
 
 import 'label.dart';
-import 'moodEntry.dart';
-import 'pilihanMood.dart';
+import 'mood_entry.dart';
+import 'mood_choices.dart';
 import 'moodType.dart';
 
 const _border = OutlineInputBorder(
