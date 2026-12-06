@@ -3,11 +3,11 @@ import 'package:hive_flutter/hive_flutter.dart';
 
 import 'create.dart';
 import 'header.dart';
-import 'kartumood.dart';
-import 'moodEntry.dart';
+import 'mood_card.dart';
+import 'mood_entry.dart';
 import 'streak.dart';
 import 'moodType.dart';
-import 'moodFace.dart';
+import 'mood_face.dart';
 import 'navgation.dart';
 import 'profil.dart';
 

@@ -1,9 +1,9 @@
 import 'package:material_ui/material_ui.dart';
 
 import 'create.dart';
-import 'moodEntry.dart';
+import 'mood_entry.dart';
 
-import 'moodFace.dart';
+import 'mood_face.dart';
 
 class ReadMoodPage extends StatelessWidget {
   const ReadMoodPage({super.key, required this.entry});

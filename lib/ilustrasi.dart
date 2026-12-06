@@ -1,7 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 
-import 'moodFace.dart';
+import 'mood_face.dart';
 import 'moodType.dart';
 
 const _folder = 'assets/images/landingPageAssets';

@@ -1,9 +1,10 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:hive_flutter/hive_flutter.dart';
 
-import 'moodEntry.dart';
+import 'settings.dart';
+import 'mood_entry.dart';
 import 'moodType.dart';
-import 'Grafik.dart';
+import 'graph.dart';
 
 class ProfilPage extends StatelessWidget {
   const ProfilPage({super.key});
@@ -34,7 +35,10 @@ class ProfilPage extends StatelessWidget {
     }
 
     return Scaffold(
-      appBar: AppBar(title: const Text('Profil')),
+      appBar: AppBar(
+        title: const Text('Profil'),
+        actions: [IconButton(onPressed: () => Navigator.push(context, MaterialPageRoute(builder: (_) => const PengaturanPage())), tooltip: 'Pengaturan', icon: const Icon(Icons.settings_outlined))],
+      ),
       body: ListView(
         children: [
           Container(
