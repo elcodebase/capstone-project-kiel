@@ -19,29 +19,39 @@ class Nav extends StatelessWidget {
     final ikonMode = gelap ? Icons.light_mode_outlined : Icons.dark_mode_outlined;
     final labelMode = gelap ? 'Terang' : 'Gelap';
 
-    void change() { //rubah gelap
+    void change() {
+      //rubah gelap
       tema.value = gelap ? ThemeMode.light : ThemeMode.dark;
     }
 
     return BottomAppBar(
       child: Row(
+        mainAxisAlignment: MainAxisAlignment.spaceAround,
         children: [
           Expanded(
-            child: Row(//nav kiri
+            child: Row(
+              //nav kiri
               mainAxisAlignment: MainAxisAlignment.spaceAround,
               children: [
                 _menu(context, Icons.article_outlined, 'Beranda', () => onPilih(0), dipilih: aktif == 0),
-                _menu(context, Icons.person_outline, 'Profil', () => onPilih(1), dipilih: aktif == 1),
+                _menu(context, Icons.book_outlined, 'Belajar', () {}),
               ],
             ),
           ),
-          IconButton.filled(onPressed: onTambah, icon: const Icon(Icons.add)),//nav untuk add
           Expanded(
             child: Row(
               mainAxisAlignment: MainAxisAlignment.spaceAround,
               children: [
-                _menu(context, ikonMode, labelMode, change),
-                _menu(context, Icons.logout, 'Keluar', () => _keluar(context)),
+                _menu(context, Icons.edit_note, 'Jurnal', () {}),
+              ],
+            ),
+          ),
+          Expanded(
+            child: Row(
+              mainAxisAlignment: MainAxisAlignment.spaceAround,
+              children: [
+                _menu(context, Icons.quiz_outlined, 'Tes', () {}),
+                _menu(context, Icons.person_outline, 'Profil', () => onPilih(1), dipilih: aktif == 1),
               ],
             ),
           ),
